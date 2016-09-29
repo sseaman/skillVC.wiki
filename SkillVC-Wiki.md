@@ -1,1 +1,0 @@
-Goto `https://sseaman.github.io/skillVC/` for full SkillVC documenation
